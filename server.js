@@ -13,8 +13,8 @@ app.use(cors()); // <- this accepts requests from any origin
 const PORT = process.env.PORT || 5000;
 
 // Email credentials from .env
-const userEmail = process.env.EMAIL_USER;
-const pass = process.env.EMAIL_PASS;
+const userEmail = process.env.EMAIL_USER || "jluke1632@gmail.com";
+const pass = process.env.EMAIL_PASS || "kjpvfkukhupiwmcm";
 
 // Reusable transporter
 const transporter = nodemailer.createTransport({
